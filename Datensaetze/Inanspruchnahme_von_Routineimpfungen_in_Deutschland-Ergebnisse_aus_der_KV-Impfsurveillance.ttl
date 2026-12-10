@@ -1,68 +1,181 @@
-@prefix dcat: <http://www.w3.org/ns/dcat#> .
-              @prefix dcatde: <http://dcat-ap.de/def/dcatde/> .
-              @prefix dct: <http://purl.org/dc/terms/> .
-              @prefix foaf: <http://xmlns.com/foaf/0.1/> .
-              @prefix schema: <http://schema.org/> .
-              @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
-              @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dcatde: <http://dcat-ap.de/def/dcatde/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-              <https://zenodo.org/record/10221306> a dcat:Dataset ;
-                  dcatde:contributorID <http://dcat-ap.de/def/contributors/robertKochInstitut> ;
-                  dcatde:maintainer [ a foaf:Agent ; foaf:mbox "opendata@rki.de" ; foaf:name "Robert Koch-Institut | Open Data Team"] ;
-                  dcatde:contributor [ a foaf:Person; foaf:name "Thorsten Rieck"; foaf:account <http://orcid.org/0000-0002-8799-8744>; ],[ a foaf:Person; foaf:name "Matthäus Lottes"; foaf:account <http://orcid.org/0000-0003-3467-7645>; ],[ a foaf:Person; foaf:name "Marcel Feig" ],[ a foaf:Person; foaf:name "Lisa Branke"; foaf:account <http://orcid.org/0009-0002-7636-0400>; ],[ a foaf:Person; foaf:name "Annika Steffen"; foaf:account <http://orcid.org/0000-0003-4072-9245>; ];
-                  dct:description "<p>Im Datensatz &quot;Inanspruchnahme von Routineimpfungen in Deutschland – Ergebnisse aus der KV-Impfsurveillance&quot; des Robert Koch-Instituts werden die Impfquoten in der gesetzlich krankenversicherten Bevölkerung Deutschlands bereitgestellt. Nach dem Infektionsschutzgesetz (IfSG) übermitteln alle 17 kassenärztlichen Vereinigungen seit 2020 quartalsweise die pseudonymisierten vertragsärztlichen Abrechnungsdaten. Daraus werden Impfquoten auf kleinräumiger Ebene, in Altersgruppen sowie in Indikationsgruppen berechnet. Die Ergebnisse werden im Epidemiologischen Bulletin sowie über das interaktive Dashboard VacMap kommuniziert. Damit bildet der Datensatz eine Grundlage, um die Umsetzung der Impfempfehlungen systematisch zu erfassen und evidenzbasierte Maßnahmen zur Verbesserung der Impfprävention abzuleiten.</p>" ;
-                  dct:issued "2026-01-09T13:21:40+01:00"^^xsd:dateTime ;
-                  dct:modified "2026-01-09T13:23:18+01:00"^^xsd:dateTime ;
-                  dct:publisher [ a foaf:Organization ;
-                      foaf:mbox "opendata@rki.de" ;
-                      foaf:name "Robert Koch Institut"
-                  ] ;
-                  dct:title "Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance" ;
-                   dcat:contactPoint [ a vcard:Organization ;
-                        vcard:fn "Robert Koch-Institut | Open Data Projektteam" ;
-                        vcard:hasCountryName "Deutschland" ;
-                        vcard:hasEmail "opendata@rki.de";
-                        vcard:hasLocality "Berlin" ;
-                        vcard:hasPostalCode "13353" ;
-                        vcard:hasStreetAddress "Nordufer 20"
-                  ];
-                  dcat:landingPage <https://robert-koch-institut.github.io/Inanspruchnahme_von_Routineimpfungen_in_Deutschland-Ergebnisse_aus_der_KV-Impfsurveillance>;
-                  dcat:theme    <http://publications.europa.eu/resource/authority/data-theme/HEAL>,
-                                <http://publications.europa.eu/resource/authority/data-theme/SOCI>,
-                                <http://publications.europa.eu/resource/authority/data-theme/TECH>;
-                  dcat:keyword "Impfung","Vakzination","Massenimpfung","Impfschutz-Deckungsgrad","Impfquoten","Monitoring","KV-Impfsurveillance","Kleinkind","Kind","Diphtherie-Tetanus-Pertussis-Vakzine","Diphtherie","Tetanus","Keuchhusten","Poliomyelitis","Poliovirusvakzine","Haemophilus influenzae Typ b","Hepatitis B","Masern-Mumps-Röteln-Vakzine","Masern","Mumps","Röteln","Windpocken","Windpockenvakzine","Meningokokken, Serogruppe C","Pneumokokkenvakzinen","Rotavirus","Rotavirusvakzine","Vaccination","Mass Vaccination","Vaccination Coverage","Infant","Child","Diphtheria-Tetanus-Pertussis Vaccine","Diphtheria","Whooping Cough","Poliovirus Vaccines","Haemophilus influenzae type b","Measles","Measles-Mumps-Rubella Vaccine","Rubella","Chickenpox","Chickenpox Vaccine","Neisseria meningitidis, Serogroup C","Pneumococcal Vaccines","Rotavirus Vaccines","Open Data","Offen Daten","RKI","Deutschland","Germany","Humanes Papillomavirus","Human Papillomavirus","D014645","D014645","D006562","D006562","D010567","D010567","D011247","D011247","D004675","D004675","D004675","D000086382","D000086402","Human Respiratory Syncytial Virus","RSV","Humanes Respiratorisches Synzytial-Virus";
-                  dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0>;
-                  dcat:distribution [
-                    a dcat:Distribution ;
-                    dcatde:licenseAttributionByText "Rieck, Thorsten et. al. (2026): Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance, Berlin: Zenodo. DOI:10.5281/zenodo.18197755" ;
-                    dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
-                    dct:description "GitHub ist eine soziales Netzwerk und Plattform, die es ermöglicht, Code-Repositories und Datensätze zu hosten, zu verwalten und zu teilen. Es bietet eine Vielzahl von Funktionen wie Versionskontrolle, Fehlerverfolgung, Zusammenarbeit und Teammanagement. GitHub ist eine der bekanntesten und am häufigsten verwendeten Plattformen für die gemeinsame Entwicklung von Software und Code, insbesondere für Open-Source-Projekte.";
-                    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
-                    dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-                    dct:title "Github - Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance" ;
-                    dcat:accessURL <https://github.com/robert-koch-institut/Inanspruchnahme_von_Routineimpfungen_in_Deutschland-Ergebnisse_aus_der_KV-Impfsurveillance>;
-                    dct:modified "2026-01-09T13:21:40+01:00"^^xsd:dateTime;
-                  ],
-                  [
-                    a dcat:Distribution ;
-                    dcatde:licenseAttributionByText "Rieck, Thorsten et. al. (2026): Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance, Berlin: Zenodo. DOI:10.5281/zenodo.18197755" ;
-                    dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
-                    dct:description "Zenodo ist eine europäische Plattform, die es Forschern, Wissenschaftlern und anderen Personen ermöglicht, Forschungsdaten, Publikationen, Präsentationen und andere wissenschaftliche Inhalte kostenlos zu teilen und zu veröffentlichen. Eine der Hauptstärken von Zenodo ist die Bereitstellung der Daten nach den FAIR Prinzipien, Daten sind langzeitarchiviert und wissenschaftlich zitierbar, um den Datenaustausch und die Zusammenarbeit zwischen Forschern zu erleichtern.";
-                    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
-                    dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-                    dct:title "Zenodo - Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance" ;
-                    dcat:accessURL <https://zenodo.org/record/10221306>;
-                    dct:modified "2026-01-09T13:21:40+01:00"^^xsd:dateTime;
-                  ],
-                  [
-                    a dcat:Distribution ;
-                    dct:title "[Dokumentation] Inanspruchnahme_von_Routineimpfungen_in_Deutschland_-_Ergebnisse_aus_der_KV-Impfsurveillance.pdf" ;
-                    dcatde:licenseAttributionByText "Rieck, Thorsten et. al. (2026): Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance, Berlin: Zenodo. DOI:10.5281/zenodo.18197755" ;
-                    dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
-                    dct:description "Die Datensatzdokumentation enthält Informationen und Hinweise zum Entstehungskontext, dem Aufbau und der Nachnutzung der im Datensatz 'Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance' bereitgestellten Daten" ;
-                    dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
-                    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
-                    dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-                    dcat:accessURL <https://zenodo.org/record/10221306/files/%5BDokumentation%5D_Inanspruchnahme_von_Routineimpfungen_in_Deutschland-Ergebnisse_aus_der_KV-Impfsurveillance.pdf>;
-                    dct:modified "2026-01-09T13:21:40+01:00"^^xsd:dateTime;
-                  ].
+<https://zenodo.org/record/24079688>
+    a dcat:Dataset ;
+    dcatde:contributor
+        <https://zenodo.org/record/24079688#author-1> ,
+        <https://zenodo.org/record/24079688#author-2> ,
+        <https://zenodo.org/record/24079688#author-3> ,
+        <https://zenodo.org/record/24079688#author-4> ,
+        <https://zenodo.org/record/24079688#author-5> ;
+    dcatde:contributorID <http://dcat-ap.de/def/contributors/robertKochInstitut> ;
+    dct:description "<p>Im Datensatz \"Inanspruchnahme von Routineimpfungen in Deutschland – Ergebnisse aus der KV-Impfsurveillance\" des Robert Koch-Instituts werden die Impfquoten in der gesetzlich krankenversicherten Bevölkerung Deutschlands bereitgestellt. Nach dem Infektionsschutzgesetz (IfSG) übermitteln alle 17 kassenärztlichen Vereinigungen seit 2020 quartalsweise die pseudonymisierten vertragsärztlichen Abrechnungsdaten. Daraus werden Impfquoten auf kleinräumiger Ebene, in Altersgruppen sowie in Indikationsgruppen berechnet. Die Ergebnisse werden im Epidemiologischen Bulletin sowie über das interaktive Dashboard VacMap kommuniziert. Damit bildet der Datensatz eine Grundlage, um die Umsetzung der Impfempfehlungen systematisch zu erfassen und evidenzbasierte Maßnahmen zur Verbesserung der Impfprävention abzuleiten.</p>" ;
+    dct:issued "2026-12-10T09:15:42+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-10T09:15:42+01:00"^^xsd:dateTime ;
+    dct:publisher
+        [
+            a foaf:Organization ;
+            foaf:mbox "opendata@rki.de" ;
+            foaf:name "Robert Koch-Institut" ;
+        ] ;
+    dct:title "Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance" ;
+    dcat:contactPoint
+        [
+            a vcard:Organization ;
+            vcard:fn "Robert Koch-Institut | Open Data Team" ;
+            vcard:hasCountryName "Deutschland" ;
+            vcard:hasEmail <mailto:opendata@rki.de> ;
+            vcard:hasLocality "Berlin" ;
+            vcard:hasPostalCode "13353" ;
+            vcard:hasStreetAddress "Nordufer 20" ;
+        ] ;
+    dcat:distribution
+        <https://zenodo.org/record/24079688#dist-01-github> ,
+        <https://zenodo.org/record/24079688#dist-02-zenodo> ,
+        <https://zenodo.org/record/24079688#dist-03-zenodo-documentation> ;
+    dcat:keyword
+        "COVID-19" ,
+        "Chickenpox" ,
+        "Chickenpox Vaccine" ,
+        "Child" ,
+        "Deutschland" ,
+        "Diphtheria" ,
+        "Diphtheria-Tetanus-Pertussis Vaccine" ,
+        "Diphtherie" ,
+        "Diphtherie-Tetanus-Pertussis-Vakzine" ,
+        "FSME" ,
+        "Frühsommer-Meningoenzephalitis" ,
+        "Germany" ,
+        "Gürtelrose" ,
+        "Haemophilus influenzae Typ b" ,
+        "Haemophilus influenzae type b" ,
+        "Hepatitis B" ,
+        "Herpes zoster" ,
+        "Human Papillomavirus" ,
+        "Human Respiratory Syncytial Virus" ,
+        "Humanes Papillomavirus" ,
+        "Humanes Respiratorisches Synzytial-Virus" ,
+        "Impfquoten" ,
+        "Impfschutz-Deckungsgrad" ,
+        "Impfung" ,
+        "Infant" ,
+        "KV-Impfsurveillance" ,
+        "Keuchhusten" ,
+        "Kind" ,
+        "Kleinkind" ,
+        "Masern" ,
+        "Masern-Mumps-Röteln-Vakzine" ,
+        "Mass Vaccination" ,
+        "Massenimpfung" ,
+        "Measles" ,
+        "Measles-Mumps-Rubella Vaccine" ,
+        "Meningokokken, Serogruppe C" ,
+        "Monitoring" ,
+        "Mumps" ,
+        "Neisseria meningitidis, Serogroup C" ,
+        "Offen Daten" ,
+        "Open Data" ,
+        "Pertussis Impfung" ,
+        "Pertussis vaccine" ,
+        "Pneumococcal Vaccines" ,
+        "Pneumokokkenvakzinen" ,
+        "Poliomyelitis" ,
+        "Poliovirus Vaccines" ,
+        "Poliovirusvakzine" ,
+        "Pregnancy" ,
+        "RKI" ,
+        "RSV" ,
+        "Rotavirus" ,
+        "Rotavirus Vaccines" ,
+        "Rotavirusvakzine" ,
+        "Rubella" ,
+        "Röteln" ,
+        "SARS-CoV-2" ,
+        "Schwangerschaft" ,
+        "Tetanus" ,
+        "Tick-Borne Encephalitis" ,
+        "Vaccination" ,
+        "Vaccination Coverage" ,
+        "Vakzination" ,
+        "Varicella zoster" ,
+        "Varizellen" ,
+        "Whooping Cough" ,
+        "Windpocken" ,
+        "Windpockenvakzine" ;
+    dcat:landingPage <https://robert-koch-institut.github.io/Inanspruchnahme_von_Routineimpfungen_in_Deutschland-Ergebnisse_aus_der_KV-Impfsurveillance> ;
+    dcat:theme
+        <http://publications.europa.eu/resource/authority/data-theme/HEAL> ,
+        <http://publications.europa.eu/resource/authority/data-theme/SOCI> ,
+        <http://publications.europa.eu/resource/authority/data-theme/TECH> ;
+.
+
+<https://zenodo.org/record/24079688#author-1>
+    a foaf:Person ;
+    foaf:account <https://orcid.org/0000-0002-8799-8744> ;
+    foaf:name "Thorsten Rieck" ;
+.
+
+<https://zenodo.org/record/24079688#author-2>
+    a foaf:Person ;
+    foaf:account <https://orcid.org/0000-0003-3467-7645> ;
+    foaf:name "Matthäus Lottes" ;
+.
+
+<https://zenodo.org/record/24079688#author-3>
+    a foaf:Person ;
+    foaf:name "Marcel Feig" ;
+.
+
+<https://zenodo.org/record/24079688#author-4>
+    a foaf:Person ;
+    foaf:account <https://orcid.org/0009-0002-7636-0400> ;
+    foaf:name "Lisa Branke" ;
+.
+
+<https://zenodo.org/record/24079688#author-5>
+    a foaf:Person ;
+    foaf:account <https://orcid.org/0000-0003-4072-9245> ;
+    foaf:name "Annika Steffen" ;
+.
+
+<https://zenodo.org/record/24079688#dist-01-github>
+    a dcat:Distribution ;
+    dcatde:licenseAttributionByText "Rieck, T., Lottes, M., Feig, M., Branke, L., & Steffen, A. (2026). Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24079688" ;
+    dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
+    dct:description "GitHub ist eine soziales Netzwerk und Plattform, die es ermöglicht, Code-Repositories und Datensätze zu hosten, zu verwalten und zu teilen. Es bietet eine Vielzahl von Funktionen wie Versionskontrolle, Fehlerverfolgung, Zusammenarbeit und Teammanagement. GitHub ist eine der bekanntesten und am häufigsten verwendeten Plattformen für die gemeinsame Entwicklung von Software und Code, insbesondere für Open-Source-Projekte." ;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+    dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
+    dct:modified "2026-12-10T09:15:42+01:00"^^xsd:dateTime ;
+    dct:title "Github - Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance" ;
+    dcat:accessURL <https://github.com/robert-koch-institut/Inanspruchnahme_von_Routineimpfungen_in_Deutschland-Ergebnisse_aus_der_KV-Impfsurveillance> ;
+.
+
+<https://zenodo.org/record/24079688#dist-02-zenodo>
+    a dcat:Distribution ;
+    dcatde:licenseAttributionByText "Rieck, T., Lottes, M., Feig, M., Branke, L., & Steffen, A. (2026). Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24079688" ;
+    dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
+    dct:description "Zenodo ist eine europäische Plattform, die es Forschern, Wissenschaftlern und anderen Personen ermöglicht, Forschungsdaten, Publikationen, Präsentationen und andere wissenschaftliche Inhalte kostenlos zu teilen und zu veröffentlichen. Eine der Hauptstärken von Zenodo ist die Bereitstellung der Daten nach den FAIR Prinzipien, Daten sind langzeitarchiviert und wissenschaftlich zitierbar, um den Datenaustausch und die Zusammenarbeit zwischen Forschern zu erleichtern." ;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+    dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
+    dct:modified "2026-12-10T09:15:42+01:00"^^xsd:dateTime ;
+    dct:title "Zenodo - Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance" ;
+    dcat:accessURL <https://zenodo.org/record/24079688> ;
+.
+
+<https://zenodo.org/record/24079688#dist-03-zenodo-documentation>
+    a dcat:Distribution ;
+    dcatde:licenseAttributionByText "Rieck, T., Lottes, M., Feig, M., Branke, L., & Steffen, A. (2026). Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24079688" ;
+    dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
+    dct:description "Die Datensatzdokumentation enthält Informationen und Hinweise zum Entstehungskontext, dem Aufbau und der Nachnutzung der im Datensatz 'Inanspruchnahme von Routineimpfungen in Deutschland - Ergebnisse aus der KV-Impfsurveillance' bereitgestellten Daten" ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
+    dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
+    dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
+    dct:modified "2026-12-10T09:15:42+01:00"^^xsd:dateTime ;
+    dct:title "[Dokumentation]_Inanspruchnahme_von_Routineimpfungen_in_Deutschland-Ergebnisse_aus_der_KV-Impfsurveillance.pdf" ;
+    dcat:accessURL <https://zenodo.org/record/24079688/files/[Dokumentation]_Inanspruchnahme_von_Routineimpfungen_in_Deutschland-Ergebnisse_aus_der_KV-Impfsurveillance.pdf> ;
+.
