@@ -5,15 +5,15 @@ PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-<https://zenodo.org/record/25318499>
+<https://zenodo.org/record/25592006>
     a dcat:Dataset ;
     dcatde:contributor
-        <https://zenodo.org/record/25318499#author-1> ,
-        <https://zenodo.org/record/25318499#author-2> ;
+        <https://zenodo.org/record/25592006#author-1> ,
+        <https://zenodo.org/record/25592006#author-2> ;
     dcatde:contributorID <http://dcat-ap.de/def/contributors/robertKochInstitut> ;
     dct:description "<p>Im Datensatz \"AKTIN – Daten zur Aufenthaltsdauer in Notaufnahmen\" werden aggregierte Daten der Routinedokumentation aus einer Auswahl deutscher Notaufnahmen aus dem AKTIN-Notaufnahmeregister bereitgestellt. Anhand der Aufenthaltsdauer kann die Belastungssituation von Notaufnahmen abgeschätzt  werden. Dies ermöglicht eine kontinuierliche und transparente Surveillance der Akutversorgungslage in deutschen Notaufnahmen. Dazu werden die aktuellen Daten mit einem Referenzmittelwert verglichen, um die Belastungssituation von Notaufnahmen zu erfassen. Der Datensatz enthält aggregierte Angaben zu Besuchszahlen, mittlerer Aufenthaltsdauer sowie Abweichungen vom Referenzwert.</p>" ;
-    dct:issued "2026-12-17T08:10:21+01:00"^^xsd:dateTime ;
-    dct:modified "2026-12-17T08:10:21+01:00"^^xsd:dateTime ;
+    dct:issued "2026-12-24T08:10:11+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T08:10:11+01:00"^^xsd:dateTime ;
     dct:publisher
         [
             a foaf:Organization ;
@@ -32,9 +32,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             vcard:hasStreetAddress "Nordufer 20" ;
         ] ;
     dcat:distribution
-        <https://zenodo.org/record/25318499#dist-01-github> ,
-        <https://zenodo.org/record/25318499#dist-02-zenodo> ,
-        <https://zenodo.org/record/25318499#dist-03-zenodo-documentation> ;
+        <https://zenodo.org/record/25592006#dist-01-github> ,
+        <https://zenodo.org/record/25592006#dist-02-zenodo> ,
+        <https://zenodo.org/record/25592006#dist-03-zenodo-documentation> ;
     dcat:keyword
         "AKTIN" ,
         "Deutschland" ,
@@ -58,70 +58,70 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <http://publications.europa.eu/resource/authority/data-theme/TECH> ;
 .
 
-<https://zenodo.org/record/25318499#author-1>
+<https://zenodo.org/record/25592006#author-1>
     a foaf:Organization ;
     foaf:name "AKTIN-Notaufnahmeregister" ;
 .
 
-<https://zenodo.org/record/25318499#author-2>
+<https://zenodo.org/record/25592006#author-2>
     a foaf:Organization ;
     foaf:name "Robert Koch-Institut" ;
 .
 
-<https://zenodo.org/record/25318499#dist-01-github>
+<https://zenodo.org/record/25592006#dist-01-github>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "AKTIN-Notaufnahmeregister, & Robert Koch-Institut. (2026). AKTIN - Daten zur Aufenthaltsdauer in Notaufnahmen [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25318499" ;
+    dcatde:licenseAttributionByText "AKTIN-Notaufnahmeregister, & Robert Koch-Institut. (2026). AKTIN - Daten zur Aufenthaltsdauer in Notaufnahmen [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25592006" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "GitHub ist eine soziales Netzwerk und Plattform, die es ermöglicht, Code-Repositories und Datensätze zu hosten, zu verwalten und zu teilen. Es bietet eine Vielzahl von Funktionen wie Versionskontrolle, Fehlerverfolgung, Zusammenarbeit und Teammanagement. GitHub ist eine der bekanntesten und am häufigsten verwendeten Plattformen für die gemeinsame Entwicklung von Software und Code, insbesondere für Open-Source-Projekte." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T08:10:21+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T08:10:11+01:00"^^xsd:dateTime ;
     dct:title "Github - AKTIN - Daten zur Aufenthaltsdauer in Notaufnahmen" ;
     dcat:accessURL <https://github.com/robert-koch-institut/AKTIN_Daten_zur_Aufenthaltsdauer_in_Notaufnahmen> ;
 .
 
-<https://zenodo.org/record/25318499#dist-02-zenodo>
+<https://zenodo.org/record/25592006#dist-02-zenodo>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "AKTIN-Notaufnahmeregister, & Robert Koch-Institut. (2026). AKTIN - Daten zur Aufenthaltsdauer in Notaufnahmen [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25318499" ;
+    dcatde:licenseAttributionByText "AKTIN-Notaufnahmeregister, & Robert Koch-Institut. (2026). AKTIN - Daten zur Aufenthaltsdauer in Notaufnahmen [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25592006" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Zenodo ist eine europäische Plattform, die es Forschern, Wissenschaftlern und anderen Personen ermöglicht, Forschungsdaten, Publikationen, Präsentationen und andere wissenschaftliche Inhalte kostenlos zu teilen und zu veröffentlichen. Eine der Hauptstärken von Zenodo ist die Bereitstellung der Daten nach den FAIR Prinzipien, Daten sind langzeitarchiviert und wissenschaftlich zitierbar, um den Datenaustausch und die Zusammenarbeit zwischen Forschern zu erleichtern." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T08:10:21+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T08:10:11+01:00"^^xsd:dateTime ;
     dct:title "Zenodo - AKTIN - Daten zur Aufenthaltsdauer in Notaufnahmen" ;
-    dcat:accessURL <https://zenodo.org/record/25318499> ;
+    dcat:accessURL <https://zenodo.org/record/25592006> ;
 .
 
-<https://zenodo.org/record/25318499#dist-03-zenodo-documentation>
+<https://zenodo.org/record/25592006#dist-03-zenodo-documentation>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "AKTIN-Notaufnahmeregister, & Robert Koch-Institut. (2026). AKTIN - Daten zur Aufenthaltsdauer in Notaufnahmen [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25318499" ;
+    dcatde:licenseAttributionByText "AKTIN-Notaufnahmeregister, & Robert Koch-Institut. (2026). AKTIN - Daten zur Aufenthaltsdauer in Notaufnahmen [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25592006" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Die Datensatzdokumentation enthält Informationen und Hinweise zum Entstehungskontext, dem Aufbau und der Nachnutzung der im Datensatz 'AKTIN - Daten zur Aufenthaltsdauer in Notaufnahmen' bereitgestellten Daten" ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T08:10:21+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T08:10:11+01:00"^^xsd:dateTime ;
     dct:title "[Dokumentation]_AKTIN_Daten_zur_Aufenthaltsdauer_in_Notaufnahmen.pdf" ;
-    dcat:accessURL <https://zenodo.org/record/25318499/files/[Dokumentation]_AKTIN_Daten_zur_Aufenthaltsdauer_in_Notaufnahmen.pdf> ;
+    dcat:accessURL <https://zenodo.org/record/25592006/files/[Dokumentation]_AKTIN_Daten_zur_Aufenthaltsdauer_in_Notaufnahmen.pdf> ;
 .
 
-<https://zenodo.org/record/25319984>
+<https://zenodo.org/record/25593439>
     a dcat:Dataset ;
     dcatde:contributor
-        <https://zenodo.org/record/25319984#author-1> ,
-        <https://zenodo.org/record/25319984#author-10> ,
-        <https://zenodo.org/record/25319984#author-2> ,
-        <https://zenodo.org/record/25319984#author-3> ,
-        <https://zenodo.org/record/25319984#author-4> ,
-        <https://zenodo.org/record/25319984#author-5> ,
-        <https://zenodo.org/record/25319984#author-6> ,
-        <https://zenodo.org/record/25319984#author-7> ,
-        <https://zenodo.org/record/25319984#author-8> ,
-        <https://zenodo.org/record/25319984#author-9> ;
+        <https://zenodo.org/record/25593439#author-1> ,
+        <https://zenodo.org/record/25593439#author-10> ,
+        <https://zenodo.org/record/25593439#author-2> ,
+        <https://zenodo.org/record/25593439#author-3> ,
+        <https://zenodo.org/record/25593439#author-4> ,
+        <https://zenodo.org/record/25593439#author-5> ,
+        <https://zenodo.org/record/25593439#author-6> ,
+        <https://zenodo.org/record/25593439#author-7> ,
+        <https://zenodo.org/record/25593439#author-8> ,
+        <https://zenodo.org/record/25593439#author-9> ;
     dcatde:contributorID <http://dcat-ap.de/def/contributors/robertKochInstitut> ;
     dct:description "<p>Im Datensatz \"ARE-Konsultationsinzidenz\" des Robert Koch-Instituts werden wöchentliche Inzidenzen von ambulanten Konsultationen mit akuter respiratorischer Erkrankung (ARE) in Deutschland bereitgestellt. Die Daten stammen vom ARE-Praxis-Sentinel des RKI. Hier werden aus Sentinelpraxen Daten von gesetzlich versicherten Patientinnen und Patienten mit einer akuten Atemwegserkrankung entweder einzelfallbasiert anhand von ICD-10-Diagnosecodes mit dem SEED/ARE-Modul oder aggregiert nach Altersgruppen über eine Online-Eingabemaske erfasst. Die ARE-Konsultationsinzidenz wird pro 100.000 Einwohner und nach Altersgruppen und Bundesländern ausgewiesen. Ziel ist es, die Krankheitslast und den saisonalen Verlauf von Atemwegserkrankungen wie Influenza, COVID-19 und RSV-Erkrankungen zu bewerten sowie epidemiologische Entwicklungen frühzeitig zu erkennen</p>" ;
-    dct:issued "2026-12-17T09:35:27+01:00"^^xsd:dateTime ;
-    dct:modified "2026-12-15T08:07:05+01:00"^^xsd:dateTime ;
+    dct:issued "2026-12-24T09:02:12+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-22T06:25:25+01:00"^^xsd:dateTime ;
     dct:publisher
         [
             a foaf:Organization ;
@@ -140,9 +140,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             vcard:hasStreetAddress "Nordufer 20" ;
         ] ;
     dcat:distribution
-        <https://zenodo.org/record/25319984#dist-01-github> ,
-        <https://zenodo.org/record/25319984#dist-02-zenodo> ,
-        <https://zenodo.org/record/25319984#dist-03-zenodo-documentation> ;
+        <https://zenodo.org/record/25593439#dist-01-github> ,
+        <https://zenodo.org/record/25593439#dist-02-zenodo> ,
+        <https://zenodo.org/record/25593439#dist-03-zenodo-documentation> ;
     dcat:keyword
         "ARE" ,
         "Akute Atemwegserkrankungen" ,
@@ -176,100 +176,100 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <http://publications.europa.eu/resource/authority/data-theme/TECH> ;
 .
 
-<https://zenodo.org/record/25319984#author-1>
+<https://zenodo.org/record/25593439#author-1>
     a foaf:Person ;
     foaf:account <https://orcid.org/0009-0004-3024-6797> ;
     foaf:name "Luise Goerlitz" ;
 .
 
-<https://zenodo.org/record/25319984#author-10>
+<https://zenodo.org/record/25593439#author-10>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0003-3448-3357> ;
     foaf:name "Silke Buda" ;
 .
 
-<https://zenodo.org/record/25319984#author-2>
+<https://zenodo.org/record/25593439#author-2>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0002-8712-6399> ;
     foaf:name "Kristin Tolksdorf" ;
 .
 
-<https://zenodo.org/record/25319984#author-3>
+<https://zenodo.org/record/25593439#author-3>
     a foaf:Person ;
     foaf:account <https://orcid.org/0009-0005-7038-4315> ;
     foaf:name "Kerstin Prahm" ;
 .
 
-<https://zenodo.org/record/25319984#author-4>
+<https://zenodo.org/record/25593439#author-4>
     a foaf:Person ;
     foaf:name "Ute Preuß" ;
 .
 
-<https://zenodo.org/record/25319984#author-5>
+<https://zenodo.org/record/25593439#author-5>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0003-1941-1734> ;
     foaf:name "Simon Krupka" ;
 .
 
-<https://zenodo.org/record/25319984#author-6>
+<https://zenodo.org/record/25593439#author-6>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0002-5818-5488> ;
     foaf:name "Juliane Wunderlich" ;
 .
 
-<https://zenodo.org/record/25319984#author-7>
+<https://zenodo.org/record/25593439#author-7>
     a foaf:Person ;
     foaf:account <https://orcid.org/0009-0007-4442-9633> ;
     foaf:name "Tamar Gvaladze" ;
 .
 
-<https://zenodo.org/record/25319984#author-8>
+<https://zenodo.org/record/25593439#author-8>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0001-6597-3995> ;
     foaf:name "Udo Buchholz" ;
 .
 
-<https://zenodo.org/record/25319984#author-9>
+<https://zenodo.org/record/25593439#author-9>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0003-3413-1431> ;
     foaf:name "Walter Haas" ;
 .
 
-<https://zenodo.org/record/25319984#dist-01-github>
+<https://zenodo.org/record/25593439#dist-01-github>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Goerlitz, L., Tolksdorf, K., Prahm, K., Preuß, U., Krupka, S., Wunderlich, J., Gvaladze, T., Buchholz, U., Haas, W., & Buda, S. (2026). ARE-Konsultationsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25319984" ;
+    dcatde:licenseAttributionByText "Goerlitz, L., Tolksdorf, K., Prahm, K., Preuß, U., Krupka, S., Wunderlich, J., Gvaladze, T., Buchholz, U., Haas, W., & Buda, S. (2026). ARE-Konsultationsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25593439" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "GitHub ist eine soziales Netzwerk und Plattform, die es ermöglicht, Code-Repositories und Datensätze zu hosten, zu verwalten und zu teilen. Es bietet eine Vielzahl von Funktionen wie Versionskontrolle, Fehlerverfolgung, Zusammenarbeit und Teammanagement. GitHub ist eine der bekanntesten und am häufigsten verwendeten Plattformen für die gemeinsame Entwicklung von Software und Code, insbesondere für Open-Source-Projekte." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T09:35:27+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:02:12+01:00"^^xsd:dateTime ;
     dct:title "Github - ARE-Konsultationsinzidenz" ;
     dcat:accessURL <https://github.com/robert-koch-institut/ARE-Konsultationsinzidenz> ;
 .
 
-<https://zenodo.org/record/25319984#dist-02-zenodo>
+<https://zenodo.org/record/25593439#dist-02-zenodo>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Goerlitz, L., Tolksdorf, K., Prahm, K., Preuß, U., Krupka, S., Wunderlich, J., Gvaladze, T., Buchholz, U., Haas, W., & Buda, S. (2026). ARE-Konsultationsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25319984" ;
+    dcatde:licenseAttributionByText "Goerlitz, L., Tolksdorf, K., Prahm, K., Preuß, U., Krupka, S., Wunderlich, J., Gvaladze, T., Buchholz, U., Haas, W., & Buda, S. (2026). ARE-Konsultationsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25593439" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Zenodo ist eine europäische Plattform, die es Forschern, Wissenschaftlern und anderen Personen ermöglicht, Forschungsdaten, Publikationen, Präsentationen und andere wissenschaftliche Inhalte kostenlos zu teilen und zu veröffentlichen. Eine der Hauptstärken von Zenodo ist die Bereitstellung der Daten nach den FAIR Prinzipien, Daten sind langzeitarchiviert und wissenschaftlich zitierbar, um den Datenaustausch und die Zusammenarbeit zwischen Forschern zu erleichtern." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T09:35:27+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:02:12+01:00"^^xsd:dateTime ;
     dct:title "Zenodo - ARE-Konsultationsinzidenz" ;
-    dcat:accessURL <https://zenodo.org/record/25319984> ;
+    dcat:accessURL <https://zenodo.org/record/25593439> ;
 .
 
-<https://zenodo.org/record/25319984#dist-03-zenodo-documentation>
+<https://zenodo.org/record/25593439#dist-03-zenodo-documentation>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Goerlitz, L., Tolksdorf, K., Prahm, K., Preuß, U., Krupka, S., Wunderlich, J., Gvaladze, T., Buchholz, U., Haas, W., & Buda, S. (2026). ARE-Konsultationsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25319984" ;
+    dcatde:licenseAttributionByText "Goerlitz, L., Tolksdorf, K., Prahm, K., Preuß, U., Krupka, S., Wunderlich, J., Gvaladze, T., Buchholz, U., Haas, W., & Buda, S. (2026). ARE-Konsultationsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25593439" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Die Datensatzdokumentation enthält Informationen und Hinweise zum Entstehungskontext, dem Aufbau und der Nachnutzung der im Datensatz 'ARE-Konsultationsinzidenz' bereitgestellten Daten" ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T09:35:27+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:02:12+01:00"^^xsd:dateTime ;
     dct:title "[Dokumentation]_ARE-Konsultationsinzidenz.pdf" ;
-    dcat:accessURL <https://zenodo.org/record/25319984/files/[Dokumentation]_ARE-Konsultationsinzidenz.pdf> ;
+    dcat:accessURL <https://zenodo.org/record/25593439/files/[Dokumentation]_ARE-Konsultationsinzidenz.pdf> ;
 .
 
 <https://zenodo.org/record/25565235>
@@ -729,13 +729,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     dcat:accessURL <https://zenodo.org/record/20397623/files/[Dokumentation]_Bundesweiter_klinischer_Krebsregisterdatensatz-Datenschema_und_Klassifikationen.pdf> ;
 .
 
-<https://zenodo.org/record/25318275>
+<https://zenodo.org/record/25591762>
     a dcat:Dataset ;
-    dcatde:contributor <https://zenodo.org/record/25318275#author-1> ;
+    dcatde:contributor <https://zenodo.org/record/25591762#author-1> ;
     dcatde:contributorID <http://dcat-ap.de/def/contributors/robertKochInstitut> ;
     dct:description "<p>Im Datensatz \"COVID-19-Fälle in Deutschland\" des Robert Koch-Instituts werden die Daten basierend auf Meldungen zu Infektionen mit dem SARS-CoV-2-Virus nach dem Infektionsschutzgesetz (IfSG) bereitgestellt. Darin enthalten sind Informationen auf Bundeslandebene zu Infektionen nach Falldefinition des Robert Koch-Instituts, differenziert nach Altersgruppen. Diese Daten dienen als Grundlage für epidemiologische Bewertungen und gesundheitspolitische Maßnahmen.</p>" ;
-    dct:issued "2026-12-17T08:00:34+01:00"^^xsd:dateTime ;
-    dct:modified "2026-12-17T03:00:35+01:00"^^xsd:dateTime ;
+    dct:issued "2026-12-24T09:13:41+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T03:00:33+01:00"^^xsd:dateTime ;
     dct:publisher
         [
             a foaf:Organization ;
@@ -754,9 +754,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             vcard:hasStreetAddress "Nordufer 20" ;
         ] ;
     dcat:distribution
-        <https://zenodo.org/record/25318275#dist-01-github> ,
-        <https://zenodo.org/record/25318275#dist-02-zenodo> ,
-        <https://zenodo.org/record/25318275#dist-03-zenodo-documentation> ;
+        <https://zenodo.org/record/25591762#dist-01-github> ,
+        <https://zenodo.org/record/25591762#dist-02-zenodo> ,
+        <https://zenodo.org/record/25591762#dist-03-zenodo-documentation> ;
     dcat:keyword
         "COVID-19" ,
         "Deutschland" ,
@@ -781,46 +781,46 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <http://publications.europa.eu/resource/authority/data-theme/TECH> ;
 .
 
-<https://zenodo.org/record/25318275#author-1>
+<https://zenodo.org/record/25591762#author-1>
     a foaf:Organization ;
     foaf:name "Robert Koch-Institut" ;
 .
 
-<https://zenodo.org/record/25318275#dist-01-github>
+<https://zenodo.org/record/25591762#dist-01-github>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). COVID-19-Fälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25318275" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). COVID-19-Fälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25591762" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "GitHub ist eine soziales Netzwerk und Plattform, die es ermöglicht, Code-Repositories und Datensätze zu hosten, zu verwalten und zu teilen. Es bietet eine Vielzahl von Funktionen wie Versionskontrolle, Fehlerverfolgung, Zusammenarbeit und Teammanagement. GitHub ist eine der bekanntesten und am häufigsten verwendeten Plattformen für die gemeinsame Entwicklung von Software und Code, insbesondere für Open-Source-Projekte." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T08:00:34+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:13:41+01:00"^^xsd:dateTime ;
     dct:title "Github - COVID-19-Fälle in Deutschland" ;
     dcat:accessURL <https://github.com/robert-koch-institut/COVID-19-Faelle_in_Deutschland> ;
 .
 
-<https://zenodo.org/record/25318275#dist-02-zenodo>
+<https://zenodo.org/record/25591762#dist-02-zenodo>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). COVID-19-Fälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25318275" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). COVID-19-Fälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25591762" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Zenodo ist eine europäische Plattform, die es Forschern, Wissenschaftlern und anderen Personen ermöglicht, Forschungsdaten, Publikationen, Präsentationen und andere wissenschaftliche Inhalte kostenlos zu teilen und zu veröffentlichen. Eine der Hauptstärken von Zenodo ist die Bereitstellung der Daten nach den FAIR Prinzipien, Daten sind langzeitarchiviert und wissenschaftlich zitierbar, um den Datenaustausch und die Zusammenarbeit zwischen Forschern zu erleichtern." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T08:00:34+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:13:41+01:00"^^xsd:dateTime ;
     dct:title "Zenodo - COVID-19-Fälle in Deutschland" ;
-    dcat:accessURL <https://zenodo.org/record/25318275> ;
+    dcat:accessURL <https://zenodo.org/record/25591762> ;
 .
 
-<https://zenodo.org/record/25318275#dist-03-zenodo-documentation>
+<https://zenodo.org/record/25591762#dist-03-zenodo-documentation>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). COVID-19-Fälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25318275" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). COVID-19-Fälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25591762" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Die Datensatzdokumentation enthält Informationen und Hinweise zum Entstehungskontext, dem Aufbau und der Nachnutzung der im Datensatz 'COVID-19-Fälle in Deutschland' bereitgestellten Daten" ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T08:00:34+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:13:41+01:00"^^xsd:dateTime ;
     dct:title "[Dokumentation]_COVID-19-Faelle_in_Deutschland.pdf" ;
-    dcat:accessURL <https://zenodo.org/record/25318275/files/[Dokumentation]_COVID-19-Faelle_in_Deutschland.pdf> ;
+    dcat:accessURL <https://zenodo.org/record/25591762/files/[Dokumentation]_COVID-19-Faelle_in_Deutschland.pdf> ;
 .
 
 <https://zenodo.org/record/25481514>
@@ -1160,22 +1160,22 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     dcat:accessURL <https://zenodo.org/record/25377156/files/[Dokumentation]_COVID-19_7-Tage-Inzidenz_in_Deutschland.pdf> ;
 .
 
-<https://zenodo.org/record/25324574>
+<https://zenodo.org/record/25593490>
     a dcat:Dataset ;
     dcatde:contributor
-        <https://zenodo.org/record/25324574#author-1> ,
-        <https://zenodo.org/record/25324574#author-2> ,
-        <https://zenodo.org/record/25324574#author-3> ,
-        <https://zenodo.org/record/25324574#author-4> ,
-        <https://zenodo.org/record/25324574#author-5> ,
-        <https://zenodo.org/record/25324574#author-6> ,
-        <https://zenodo.org/record/25324574#author-7> ,
-        <https://zenodo.org/record/25324574#author-8> ,
-        <https://zenodo.org/record/25324574#author-9> ;
+        <https://zenodo.org/record/25593490#author-1> ,
+        <https://zenodo.org/record/25593490#author-2> ,
+        <https://zenodo.org/record/25593490#author-3> ,
+        <https://zenodo.org/record/25593490#author-4> ,
+        <https://zenodo.org/record/25593490#author-5> ,
+        <https://zenodo.org/record/25593490#author-6> ,
+        <https://zenodo.org/record/25593490#author-7> ,
+        <https://zenodo.org/record/25593490#author-8> ,
+        <https://zenodo.org/record/25593490#author-9> ;
     dcatde:contributorID <http://dcat-ap.de/def/contributors/robertKochInstitut> ;
     dct:description "<p>Im Datensatz \"COVID-ARE-Konsultationsinzidenz\" des Robert Koch-Instituts werden wöchentliche Inzidenzen von ambulanten Konsultationen mit akuter respiratorischer Erkrankung (ARE) und zusätzlicher COVID-19-Diagnose in Deutschland bereitgestellt. Über das syndromische Surveillance-Modul SEED-ARE werden aus Sentinelpraxen Daten von gesetzlich versicherten Patientinnen und Patienten mit einer akuten Atemwegserkrankung inklusive der jeweiligen ICD-10-Diagnosecodes elektronisch übermittelt. Die COVID-ARE-Konsultationsinzidenz wird pro 100.000 Einwohner und nach Altersgruppen ausgewiesen. Der Datensatz ermöglicht eine zeitnahe Einschätzung der Krankheitslast und unterstützt evidenzbasierte Entscheidungen im Infektionsgeschehen mit COVID-19.</p>" ;
-    dct:issued "2026-12-17T11:45:09+01:00"^^xsd:dateTime ;
-    dct:modified "2026-12-17T11:45:09+01:00"^^xsd:dateTime ;
+    dct:issued "2026-12-24T09:04:10+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:04:10+01:00"^^xsd:dateTime ;
     dct:publisher
         [
             a foaf:Organization ;
@@ -1194,9 +1194,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             vcard:hasStreetAddress "Nordufer 20" ;
         ] ;
     dcat:distribution
-        <https://zenodo.org/record/25324574#dist-01-github> ,
-        <https://zenodo.org/record/25324574#dist-02-zenodo> ,
-        <https://zenodo.org/record/25324574#dist-03-zenodo-documentation> ;
+        <https://zenodo.org/record/25593490#dist-01-github> ,
+        <https://zenodo.org/record/25593490#dist-02-zenodo> ,
+        <https://zenodo.org/record/25593490#dist-03-zenodo-documentation> ;
     dcat:keyword
         "ARE" ,
         "Akute Atemwegserkrankungen" ,
@@ -1230,94 +1230,94 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <http://publications.europa.eu/resource/authority/data-theme/TECH> ;
 .
 
-<https://zenodo.org/record/25324574#author-1>
+<https://zenodo.org/record/25593490#author-1>
     a foaf:Person ;
     foaf:account <https://orcid.org/0009-0004-3024-6797> ;
     foaf:name "Luise Goerlitz" ;
 .
 
-<https://zenodo.org/record/25324574#author-2>
+<https://zenodo.org/record/25593490#author-2>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0002-8712-6399> ;
     foaf:name "Kristin Tolksdorf" ;
 .
 
-<https://zenodo.org/record/25324574#author-3>
+<https://zenodo.org/record/25593490#author-3>
     a foaf:Person ;
     foaf:account <https://orcid.org/0009-0005-7038-4315> ;
     foaf:name "Kerstin Prahm" ;
 .
 
-<https://zenodo.org/record/25324574#author-4>
+<https://zenodo.org/record/25593490#author-4>
     a foaf:Person ;
     foaf:name "Ute Preuß" ;
 .
 
-<https://zenodo.org/record/25324574#author-5>
+<https://zenodo.org/record/25593490#author-5>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0003-1941-1734> ;
     foaf:name "Simon Krupka" ;
 .
 
-<https://zenodo.org/record/25324574#author-6>
+<https://zenodo.org/record/25593490#author-6>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0002-5818-5488> ;
     foaf:name "Juliane Wunderlich" ;
 .
 
-<https://zenodo.org/record/25324574#author-7>
+<https://zenodo.org/record/25593490#author-7>
     a foaf:Person ;
     foaf:account <https://orcid.org/0009-0007-4442-9633> ;
     foaf:name "Tamar Gvaladze" ;
 .
 
-<https://zenodo.org/record/25324574#author-8>
+<https://zenodo.org/record/25593490#author-8>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0003-3413-1431> ;
     foaf:name "Walter Haas" ;
 .
 
-<https://zenodo.org/record/25324574#author-9>
+<https://zenodo.org/record/25593490#author-9>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0003-3448-3357> ;
     foaf:name "Silke Buda" ;
 .
 
-<https://zenodo.org/record/25324574#dist-01-github>
+<https://zenodo.org/record/25593490#dist-01-github>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Goerlitz, L., Tolksdorf, K., Prahm, K., Preuß, U., Krupka, S., Wunderlich, J., Gvaladze, T., Haas, W., & Buda, S. (2026). COVID-ARE-Konsultationsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25324574" ;
+    dcatde:licenseAttributionByText "Goerlitz, L., Tolksdorf, K., Prahm, K., Preuß, U., Krupka, S., Wunderlich, J., Gvaladze, T., Haas, W., & Buda, S. (2026). COVID-ARE-Konsultationsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25593490" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "GitHub ist eine soziales Netzwerk und Plattform, die es ermöglicht, Code-Repositories und Datensätze zu hosten, zu verwalten und zu teilen. Es bietet eine Vielzahl von Funktionen wie Versionskontrolle, Fehlerverfolgung, Zusammenarbeit und Teammanagement. GitHub ist eine der bekanntesten und am häufigsten verwendeten Plattformen für die gemeinsame Entwicklung von Software und Code, insbesondere für Open-Source-Projekte." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T11:45:09+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:04:10+01:00"^^xsd:dateTime ;
     dct:title "Github - COVID-ARE-Konsultationsinzidenz" ;
     dcat:accessURL <https://github.com/robert-koch-institut/COVID-ARE-Konsultationsinzidenz> ;
 .
 
-<https://zenodo.org/record/25324574#dist-02-zenodo>
+<https://zenodo.org/record/25593490#dist-02-zenodo>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Goerlitz, L., Tolksdorf, K., Prahm, K., Preuß, U., Krupka, S., Wunderlich, J., Gvaladze, T., Haas, W., & Buda, S. (2026). COVID-ARE-Konsultationsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25324574" ;
+    dcatde:licenseAttributionByText "Goerlitz, L., Tolksdorf, K., Prahm, K., Preuß, U., Krupka, S., Wunderlich, J., Gvaladze, T., Haas, W., & Buda, S. (2026). COVID-ARE-Konsultationsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25593490" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Zenodo ist eine europäische Plattform, die es Forschern, Wissenschaftlern und anderen Personen ermöglicht, Forschungsdaten, Publikationen, Präsentationen und andere wissenschaftliche Inhalte kostenlos zu teilen und zu veröffentlichen. Eine der Hauptstärken von Zenodo ist die Bereitstellung der Daten nach den FAIR Prinzipien, Daten sind langzeitarchiviert und wissenschaftlich zitierbar, um den Datenaustausch und die Zusammenarbeit zwischen Forschern zu erleichtern." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T11:45:09+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:04:10+01:00"^^xsd:dateTime ;
     dct:title "Zenodo - COVID-ARE-Konsultationsinzidenz" ;
-    dcat:accessURL <https://zenodo.org/record/25324574> ;
+    dcat:accessURL <https://zenodo.org/record/25593490> ;
 .
 
-<https://zenodo.org/record/25324574#dist-03-zenodo-documentation>
+<https://zenodo.org/record/25593490#dist-03-zenodo-documentation>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Goerlitz, L., Tolksdorf, K., Prahm, K., Preuß, U., Krupka, S., Wunderlich, J., Gvaladze, T., Haas, W., & Buda, S. (2026). COVID-ARE-Konsultationsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25324574" ;
+    dcatde:licenseAttributionByText "Goerlitz, L., Tolksdorf, K., Prahm, K., Preuß, U., Krupka, S., Wunderlich, J., Gvaladze, T., Haas, W., & Buda, S. (2026). COVID-ARE-Konsultationsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25593490" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Die Datensatzdokumentation enthält Informationen und Hinweise zum Entstehungskontext, dem Aufbau und der Nachnutzung der im Datensatz 'COVID-ARE-Konsultationsinzidenz' bereitgestellten Daten" ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T11:45:09+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:04:10+01:00"^^xsd:dateTime ;
     dct:title "[Dokumentation]_COVID-ARE-Konsultationsinzidenz.pdf" ;
-    dcat:accessURL <https://zenodo.org/record/25324574/files/[Dokumentation]_COVID-ARE-Konsultationsinzidenz.pdf> ;
+    dcat:accessURL <https://zenodo.org/record/25593490/files/[Dokumentation]_COVID-ARE-Konsultationsinzidenz.pdf> ;
 .
 
               <https://zenodo.org/record/7804974> a dcat:Dataset ;
@@ -1564,15 +1564,15 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
                     dct:modified "2023-08-10T13:32:37+02:00"^^xsd:dateTime;
                   ].
 
-<https://zenodo.org/record/25566302>
+<https://zenodo.org/record/25601170>
     a dcat:Dataset ;
     dcatde:contributor
-        <https://zenodo.org/record/25566302#author-1> ,
-        <https://zenodo.org/record/25566302#author-2> ;
+        <https://zenodo.org/record/25601170#author-1> ,
+        <https://zenodo.org/record/25601170#author-2> ;
     dcatde:contributorID <http://dcat-ap.de/def/contributors/robertKochInstitut> ;
     dct:description "<p>Der Datensatz \"Daten der Notaufnahmesurveillance\" wird durch das Robert Koch-Institut und die Betreiber der AKTIN-Infrastruktur und des Notaufnahmeregisters bereitgestellt. Der Datensatz beinhaltet aggregierte Routinedaten aus deutschen Notaufnahmen zur syndromischen Überwachung von akuten Erkrankungen. Dazu zählen grippeähnliche Erkrankungen (ILI), Coronavirus-Erkrankungen (COVID-19), akute respiratorische Erkrankungen (ARE), schwere akute respiratorische Infektionen (SARI), Respiratorische Synzytial-Virus-Infektionen (RSV) und  gastrointestinale Infektionen (GI) sowie hitzeassoziierte Notaufnahmevorstellungen (HEAT). Dabei werden der relative Anteil dieser Erkrankungen an der Gesamtzahl der Notaufnahmevorstellungen sowie die berechneten Erwartungswerte und Prädiktionsintervalle ausgewiesen. Die Daten sind nach Notaufnahmetypen und Altersgruppen aggregiert. Damit bietet der Datensatz eine wertvolle Ressource für die Forschung im Bereich der Notfallmedizin und der Überwachung akuter Gesundheitsereignisse in Deutschland.</p>" ;
-    dct:issued "2026-12-23T13:30:24+01:00"^^xsd:dateTime ;
-    dct:modified "2026-12-23T00:00:00+01:00"^^xsd:dateTime ;
+    dct:issued "2026-12-24T17:13:14+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T00:00:00+01:00"^^xsd:dateTime ;
     dct:publisher
         [
             a foaf:Organization ;
@@ -1591,9 +1591,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             vcard:hasStreetAddress "Nordufer 20" ;
         ] ;
     dcat:distribution
-        <https://zenodo.org/record/25566302#dist-01-github> ,
-        <https://zenodo.org/record/25566302#dist-02-zenodo> ,
-        <https://zenodo.org/record/25566302#dist-03-zenodo-documentation> ;
+        <https://zenodo.org/record/25601170#dist-01-github> ,
+        <https://zenodo.org/record/25601170#dist-02-zenodo> ,
+        <https://zenodo.org/record/25601170#dist-03-zenodo-documentation> ;
     dcat:keyword
         "AKTIN" ,
         "Acute Disease" ,
@@ -1634,51 +1634,51 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <http://publications.europa.eu/resource/authority/data-theme/TECH> ;
 .
 
-<https://zenodo.org/record/25566302#author-1>
+<https://zenodo.org/record/25601170#author-1>
     a foaf:Organization ;
     foaf:name "Robert Koch-Institut" ;
 .
 
-<https://zenodo.org/record/25566302#author-2>
+<https://zenodo.org/record/25601170#author-2>
     a foaf:Organization ;
     foaf:name "AKTIN-Infrastruktur und das Notaufnahmeregister" ;
 .
 
-<https://zenodo.org/record/25566302#dist-01-github>
+<https://zenodo.org/record/25601170#dist-01-github>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut, & AKTIN-Infrastruktur und das Notaufnahmeregister. (2026). Daten der Notaufnahmesurveillance [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25566302" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut, & AKTIN-Infrastruktur und das Notaufnahmeregister. (2026). Daten der Notaufnahmesurveillance [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25601170" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "GitHub ist eine soziales Netzwerk und Plattform, die es ermöglicht, Code-Repositories und Datensätze zu hosten, zu verwalten und zu teilen. Es bietet eine Vielzahl von Funktionen wie Versionskontrolle, Fehlerverfolgung, Zusammenarbeit und Teammanagement. GitHub ist eine der bekanntesten und am häufigsten verwendeten Plattformen für die gemeinsame Entwicklung von Software und Code, insbesondere für Open-Source-Projekte." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-23T13:30:24+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T17:13:14+01:00"^^xsd:dateTime ;
     dct:title "Github - Daten der Notaufnahmesurveillance" ;
     dcat:accessURL <https://github.com/robert-koch-institut/Daten_der_Notaufnahmesurveillance> ;
 .
 
-<https://zenodo.org/record/25566302#dist-02-zenodo>
+<https://zenodo.org/record/25601170#dist-02-zenodo>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut, & AKTIN-Infrastruktur und das Notaufnahmeregister. (2026). Daten der Notaufnahmesurveillance [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25566302" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut, & AKTIN-Infrastruktur und das Notaufnahmeregister. (2026). Daten der Notaufnahmesurveillance [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25601170" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Zenodo ist eine europäische Plattform, die es Forschern, Wissenschaftlern und anderen Personen ermöglicht, Forschungsdaten, Publikationen, Präsentationen und andere wissenschaftliche Inhalte kostenlos zu teilen und zu veröffentlichen. Eine der Hauptstärken von Zenodo ist die Bereitstellung der Daten nach den FAIR Prinzipien, Daten sind langzeitarchiviert und wissenschaftlich zitierbar, um den Datenaustausch und die Zusammenarbeit zwischen Forschern zu erleichtern." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-23T13:30:24+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T17:13:14+01:00"^^xsd:dateTime ;
     dct:title "Zenodo - Daten der Notaufnahmesurveillance" ;
-    dcat:accessURL <https://zenodo.org/record/25566302> ;
+    dcat:accessURL <https://zenodo.org/record/25601170> ;
 .
 
-<https://zenodo.org/record/25566302#dist-03-zenodo-documentation>
+<https://zenodo.org/record/25601170#dist-03-zenodo-documentation>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut, & AKTIN-Infrastruktur und das Notaufnahmeregister. (2026). Daten der Notaufnahmesurveillance [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25566302" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut, & AKTIN-Infrastruktur und das Notaufnahmeregister. (2026). Daten der Notaufnahmesurveillance [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25601170" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Die Datensatzdokumentation enthält Informationen und Hinweise zum Entstehungskontext, dem Aufbau und der Nachnutzung der im Datensatz 'Daten der Notaufnahmesurveillance' bereitgestellten Daten" ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-23T13:30:24+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T17:13:14+01:00"^^xsd:dateTime ;
     dct:title "[Dokumentation]_Daten_der_Notaufnahmesurveillance.pdf" ;
-    dcat:accessURL <https://zenodo.org/record/25566302/files/[Dokumentation]_Daten_der_Notaufnahmesurveillance.pdf> ;
+    dcat:accessURL <https://zenodo.org/record/25601170/files/[Dokumentation]_Daten_der_Notaufnahmesurveillance.pdf> ;
 .
 
 <https://zenodo.org/record/25561059>
@@ -2515,20 +2515,20 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     dcat:accessURL <https://zenodo.org/record/24099416/files/[Dokumentation]_Gesundheitsberichterstattung_-_Daten_zu_nichtuebertragbaren_Erkrankungen.pdf> ;
 .
 
-<https://zenodo.org/record/25320320>
+<https://zenodo.org/record/25593613>
     a dcat:Dataset ;
     dcatde:contributor
-        <https://zenodo.org/record/25320320#author-1> ,
-        <https://zenodo.org/record/25320320#author-2> ,
-        <https://zenodo.org/record/25320320#author-3> ,
-        <https://zenodo.org/record/25320320#author-4> ,
-        <https://zenodo.org/record/25320320#author-5> ,
-        <https://zenodo.org/record/25320320#author-6> ,
-        <https://zenodo.org/record/25320320#author-7> ;
+        <https://zenodo.org/record/25593613#author-1> ,
+        <https://zenodo.org/record/25593613#author-2> ,
+        <https://zenodo.org/record/25593613#author-3> ,
+        <https://zenodo.org/record/25593613#author-4> ,
+        <https://zenodo.org/record/25593613#author-5> ,
+        <https://zenodo.org/record/25593613#author-6> ,
+        <https://zenodo.org/record/25593613#author-7> ;
     dcatde:contributorID <http://dcat-ap.de/def/contributors/robertKochInstitut> ;
     dct:description "<p>Im Datensatz \"GrippeWeb - Daten des Wochenberichts\" des Robert Koch-Instituts werden wöchentliche, bevölkerungsbasierte Schätzungen zur Inzidenz akuter respiratorischer Erkrankungen (ARE) und grippeähnlicher Erkrankungen (ILI) in Deutschland bereitgestellt. GrippeWeb als Online-Portal zur partizipativen syndromischen Surveillance nutzt Selbstauskünfte freiwilliger, pseudonym registrierter Teilnehmender ab 16 Jahren zu Symptomen wie Husten, Fieber und Halsschmerzen. Daraus werden Inzidenzen nach Altersgruppen und Regionen errechnet. Die erhobenen Daten unterstützen die Überwachung saisonaler Infektionen und dienen der Risikobewertung in Pandemien wie COVID-19.</p>" ;
-    dct:issued "2026-12-17T09:39:48+01:00"^^xsd:dateTime ;
-    dct:modified "2026-12-15T04:52:53+01:00"^^xsd:dateTime ;
+    dct:issued "2026-12-24T09:11:40+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-22T05:46:56+01:00"^^xsd:dateTime ;
     dct:publisher
         [
             a foaf:Organization ;
@@ -2547,9 +2547,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             vcard:hasStreetAddress "Nordufer 20" ;
         ] ;
     dcat:distribution
-        <https://zenodo.org/record/25320320#dist-01-github> ,
-        <https://zenodo.org/record/25320320#dist-02-zenodo> ,
-        <https://zenodo.org/record/25320320#dist-03-zenodo-documentation> ;
+        <https://zenodo.org/record/25593613#dist-01-github> ,
+        <https://zenodo.org/record/25593613#dist-02-zenodo> ,
+        <https://zenodo.org/record/25593613#dist-03-zenodo-documentation> ;
     dcat:keyword
         "ARE" ,
         "Atemwegsinfektionen" ,
@@ -2579,82 +2579,82 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <http://publications.europa.eu/resource/authority/data-theme/TECH> ;
 .
 
-<https://zenodo.org/record/25320320#author-1>
+<https://zenodo.org/record/25593613#author-1>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0001-6597-3995> ;
     foaf:name "Udo Buchholz" ;
 .
 
-<https://zenodo.org/record/25320320#author-2>
+<https://zenodo.org/record/25593613#author-2>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0002-1686-0289> ;
     foaf:name "Ann-Sophie Lehfeld" ;
 .
 
-<https://zenodo.org/record/25320320#author-3>
+<https://zenodo.org/record/25593613#author-3>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0002-6455-8527> ;
     foaf:name "Anna Loenenbach" ;
 .
 
-<https://zenodo.org/record/25320320#author-4>
+<https://zenodo.org/record/25593613#author-4>
     a foaf:Person ;
     foaf:account <https://orcid.org/0009-0005-7038-4315> ;
     foaf:name "Kerstin Prahm" ;
 .
 
-<https://zenodo.org/record/25320320#author-5>
+<https://zenodo.org/record/25593613#author-5>
     a foaf:Person ;
     foaf:name "Ute Preuß" ;
 .
 
-<https://zenodo.org/record/25320320#author-6>
+<https://zenodo.org/record/25593613#author-6>
     a foaf:Person ;
     foaf:account <https://orcid.org/0009-0001-8652-0490> ;
     foaf:name "Anastassiya Stepanovich-Falke" ;
 .
 
-<https://zenodo.org/record/25320320#author-7>
+<https://zenodo.org/record/25593613#author-7>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0003-3413-1431> ;
     foaf:name "Walter Haas" ;
 .
 
-<https://zenodo.org/record/25320320#dist-01-github>
+<https://zenodo.org/record/25593613#dist-01-github>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Buchholz, U., Lehfeld, A., Loenenbach, A., Prahm, K., Preuß, U., Stepanovich-Falke, A., & Haas, W. (2026). GrippeWeb - Daten des Wochenberichts [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25320320" ;
+    dcatde:licenseAttributionByText "Buchholz, U., Lehfeld, A., Loenenbach, A., Prahm, K., Preuß, U., Stepanovich-Falke, A., & Haas, W. (2026). GrippeWeb - Daten des Wochenberichts [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25593613" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "GitHub ist eine soziales Netzwerk und Plattform, die es ermöglicht, Code-Repositories und Datensätze zu hosten, zu verwalten und zu teilen. Es bietet eine Vielzahl von Funktionen wie Versionskontrolle, Fehlerverfolgung, Zusammenarbeit und Teammanagement. GitHub ist eine der bekanntesten und am häufigsten verwendeten Plattformen für die gemeinsame Entwicklung von Software und Code, insbesondere für Open-Source-Projekte." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T09:39:48+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:11:40+01:00"^^xsd:dateTime ;
     dct:title "Github - GrippeWeb - Daten des Wochenberichts" ;
     dcat:accessURL <https://github.com/robert-koch-institut/GrippeWeb_Daten_des_Wochenberichts> ;
 .
 
-<https://zenodo.org/record/25320320#dist-02-zenodo>
+<https://zenodo.org/record/25593613#dist-02-zenodo>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Buchholz, U., Lehfeld, A., Loenenbach, A., Prahm, K., Preuß, U., Stepanovich-Falke, A., & Haas, W. (2026). GrippeWeb - Daten des Wochenberichts [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25320320" ;
+    dcatde:licenseAttributionByText "Buchholz, U., Lehfeld, A., Loenenbach, A., Prahm, K., Preuß, U., Stepanovich-Falke, A., & Haas, W. (2026). GrippeWeb - Daten des Wochenberichts [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25593613" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Zenodo ist eine europäische Plattform, die es Forschern, Wissenschaftlern und anderen Personen ermöglicht, Forschungsdaten, Publikationen, Präsentationen und andere wissenschaftliche Inhalte kostenlos zu teilen und zu veröffentlichen. Eine der Hauptstärken von Zenodo ist die Bereitstellung der Daten nach den FAIR Prinzipien, Daten sind langzeitarchiviert und wissenschaftlich zitierbar, um den Datenaustausch und die Zusammenarbeit zwischen Forschern zu erleichtern." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T09:39:48+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:11:40+01:00"^^xsd:dateTime ;
     dct:title "Zenodo - GrippeWeb - Daten des Wochenberichts" ;
-    dcat:accessURL <https://zenodo.org/record/25320320> ;
+    dcat:accessURL <https://zenodo.org/record/25593613> ;
 .
 
-<https://zenodo.org/record/25320320#dist-03-zenodo-documentation>
+<https://zenodo.org/record/25593613#dist-03-zenodo-documentation>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Buchholz, U., Lehfeld, A., Loenenbach, A., Prahm, K., Preuß, U., Stepanovich-Falke, A., & Haas, W. (2026). GrippeWeb - Daten des Wochenberichts [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25320320" ;
+    dcatde:licenseAttributionByText "Buchholz, U., Lehfeld, A., Loenenbach, A., Prahm, K., Preuß, U., Stepanovich-Falke, A., & Haas, W. (2026). GrippeWeb - Daten des Wochenberichts [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25593613" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Die Datensatzdokumentation enthält Informationen und Hinweise zum Entstehungskontext, dem Aufbau und der Nachnutzung der im Datensatz 'GrippeWeb - Daten des Wochenberichts' bereitgestellten Daten" ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T09:39:48+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:11:40+01:00"^^xsd:dateTime ;
     dct:title "[Dokumentation]_GrippeWeb_Daten_des_Wochenberichts.pdf" ;
-    dcat:accessURL <https://zenodo.org/record/25320320/files/[Dokumentation]_GrippeWeb_Daten_des_Wochenberichts.pdf> ;
+    dcat:accessURL <https://zenodo.org/record/25593613/files/[Dokumentation]_GrippeWeb_Daten_des_Wochenberichts.pdf> ;
 .
 
               <https://zenodo.org/record/8246796> a dcat:Dataset ;
@@ -2893,13 +2893,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     dcat:accessURL <https://zenodo.org/record/24079688/files/[Dokumentation]_Inanspruchnahme_von_Routineimpfungen_in_Deutschland-Ergebnisse_aus_der_KV-Impfsurveillance.pdf> ;
 .
 
-<https://zenodo.org/record/25318282>
+<https://zenodo.org/record/25591853>
     a dcat:Dataset ;
-    dcatde:contributor <https://zenodo.org/record/25318282#author-1> ;
+    dcatde:contributor <https://zenodo.org/record/25591853#author-1> ;
     dcatde:contributorID <http://dcat-ap.de/def/contributors/robertKochInstitut> ;
     dct:description "<p>Im Datensatz \"Laborbestätigte Influenzafälle in Deutschland\" des Robert Koch-Instituts werden die Daten basierend auf Meldungen zu Infektionen mit dem Influenzavirus nach dem Infektionsschutzgesetz (IfSG) bereitgestellt. Darin enthalten sind Informationen auf Bundeslandebene zu Infektionen nach Falldefinition des Robert Koch-Instituts, differenziert nach Altersgruppen. Diese Daten dienen als Grundlage für epidemiologische Bewertungen und gesundheitspolitische Maßnahmen.</p>" ;
-    dct:issued "2026-12-17T08:00:58+01:00"^^xsd:dateTime ;
-    dct:modified "2026-12-17T03:00:54+01:00"^^xsd:dateTime ;
+    dct:issued "2026-12-24T09:24:35+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T03:00:23+01:00"^^xsd:dateTime ;
     dct:publisher
         [
             a foaf:Organization ;
@@ -2918,9 +2918,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             vcard:hasStreetAddress "Nordufer 20" ;
         ] ;
     dcat:distribution
-        <https://zenodo.org/record/25318282#dist-01-github> ,
-        <https://zenodo.org/record/25318282#dist-02-zenodo> ,
-        <https://zenodo.org/record/25318282#dist-03-zenodo-documentation> ;
+        <https://zenodo.org/record/25591853#dist-01-github> ,
+        <https://zenodo.org/record/25591853#dist-02-zenodo> ,
+        <https://zenodo.org/record/25591853#dist-03-zenodo-documentation> ;
     dcat:keyword
         "Deutschland" ,
         "Epidemiologie" ,
@@ -2944,46 +2944,46 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <http://publications.europa.eu/resource/authority/data-theme/TECH> ;
 .
 
-<https://zenodo.org/record/25318282#author-1>
+<https://zenodo.org/record/25591853#author-1>
     a foaf:Organization ;
     foaf:name "Robert Koch-Institut" ;
 .
 
-<https://zenodo.org/record/25318282#dist-01-github>
+<https://zenodo.org/record/25591853#dist-01-github>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Laborbestätigte Influenzafälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25318282" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Laborbestätigte Influenzafälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25591853" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "GitHub ist eine soziales Netzwerk und Plattform, die es ermöglicht, Code-Repositories und Datensätze zu hosten, zu verwalten und zu teilen. Es bietet eine Vielzahl von Funktionen wie Versionskontrolle, Fehlerverfolgung, Zusammenarbeit und Teammanagement. GitHub ist eine der bekanntesten und am häufigsten verwendeten Plattformen für die gemeinsame Entwicklung von Software und Code, insbesondere für Open-Source-Projekte." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T08:00:58+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:24:35+01:00"^^xsd:dateTime ;
     dct:title "Github - Laborbestätigte Influenzafälle in Deutschland" ;
     dcat:accessURL <https://github.com/robert-koch-institut/Influenzafaelle_in_Deutschland> ;
 .
 
-<https://zenodo.org/record/25318282#dist-02-zenodo>
+<https://zenodo.org/record/25591853#dist-02-zenodo>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Laborbestätigte Influenzafälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25318282" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Laborbestätigte Influenzafälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25591853" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Zenodo ist eine europäische Plattform, die es Forschern, Wissenschaftlern und anderen Personen ermöglicht, Forschungsdaten, Publikationen, Präsentationen und andere wissenschaftliche Inhalte kostenlos zu teilen und zu veröffentlichen. Eine der Hauptstärken von Zenodo ist die Bereitstellung der Daten nach den FAIR Prinzipien, Daten sind langzeitarchiviert und wissenschaftlich zitierbar, um den Datenaustausch und die Zusammenarbeit zwischen Forschern zu erleichtern." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T08:00:58+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:24:35+01:00"^^xsd:dateTime ;
     dct:title "Zenodo - Laborbestätigte Influenzafälle in Deutschland" ;
-    dcat:accessURL <https://zenodo.org/record/25318282> ;
+    dcat:accessURL <https://zenodo.org/record/25591853> ;
 .
 
-<https://zenodo.org/record/25318282#dist-03-zenodo-documentation>
+<https://zenodo.org/record/25591853#dist-03-zenodo-documentation>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Laborbestätigte Influenzafälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25318282" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Laborbestätigte Influenzafälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25591853" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Die Datensatzdokumentation enthält Informationen und Hinweise zum Entstehungskontext, dem Aufbau und der Nachnutzung der im Datensatz 'Laborbestätigte Influenzafälle in Deutschland' bereitgestellten Daten" ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T08:00:58+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:24:35+01:00"^^xsd:dateTime ;
     dct:title "[Dokumentation]_Influenzafaelle_in_Deutschland.pdf" ;
-    dcat:accessURL <https://zenodo.org/record/25318282/files/[Dokumentation]_Influenzafaelle_in_Deutschland.pdf> ;
+    dcat:accessURL <https://zenodo.org/record/25591853/files/[Dokumentation]_Influenzafaelle_in_Deutschland.pdf> ;
 .
 
 <https://zenodo.org/record/24533275>
@@ -3086,13 +3086,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     dcat:accessURL <https://zenodo.org/record/24533275/files/[Dokumentation]_Intensivkapazitaeten_und_COVID-19-Intensivbettenbelegung_in_Deutschland.pdf> ;
 .
 
-<https://zenodo.org/record/25568212>
+<https://zenodo.org/record/25602797>
     a dcat:Dataset ;
-    dcatde:contributor <https://zenodo.org/record/25568212#author-1> ;
+    dcatde:contributor <https://zenodo.org/record/25602797#author-1> ;
     dcatde:contributorID <http://dcat-ap.de/def/contributors/robertKochInstitut> ;
     dct:description "<p>Der Datensatz \"Intensivkapazitäten und Intensivbettenbelegung in Deutschland\" des Robert Koch-Instituts dokumentiert seit April 2020 die tägliche intensivmedizinische Versorgungslage in Deutschland. Basierend auf Meldungen aller intensivbettenführenden Akutkrankenhäuser in Deutschland erfasst das DIVI-Intensivregister Echtzeitdaten zu betreibbaren und belegten Intensivbetten, zu freien invasiven Beatmungskapazitäten und zur Betriebssituation im Rahmen der Akutversorgung. Die Erhebung differenziert nach Behandlungsschwerpunkt (Erwachsene, Kinder) und Regionen. Die Daten stehen aggregiert auf Bundes- und Landesebene zur Verfügung. Damit dient der Datensatz als Grundlage für die Überwachung und Koordination von Behandlungskapazitäten, sowie für politische Entscheidungsprozesse in Krisenzeiten und darüber hinaus.Detailliertere, bislang COVID-19-spezifische Kennzahlen (u. a. COVID-19-Fallzahlen, Altersstruktur, Versorgungsstufe, Versorgungsart) sowie die Aggregation auf Landkreisebene, die in früheren Versionen dieses Datensatzes veröffentlicht wurden, werden seit der Umstellung nicht mehr fortlaufend bereitgestellt. Die archivierten historischen Daten stehen weiterhin zur Verfügung.</p>" ;
-    dct:issued "2026-12-23T14:30:15+01:00"^^xsd:dateTime ;
-    dct:modified "2026-12-23T14:30:15+01:00"^^xsd:dateTime ;
+    dct:issued "2026-12-24T14:30:15+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T14:30:15+01:00"^^xsd:dateTime ;
     dct:publisher
         [
             a foaf:Organization ;
@@ -3111,9 +3111,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             vcard:hasStreetAddress "Nordufer 20" ;
         ] ;
     dcat:distribution
-        <https://zenodo.org/record/25568212#dist-01-github> ,
-        <https://zenodo.org/record/25568212#dist-02-zenodo> ,
-        <https://zenodo.org/record/25568212#dist-03-zenodo-documentation> ;
+        <https://zenodo.org/record/25602797#dist-01-github> ,
+        <https://zenodo.org/record/25602797#dist-02-zenodo> ,
+        <https://zenodo.org/record/25602797#dist-03-zenodo-documentation> ;
     dcat:keyword
         "Beatmung, künstliche" ,
         "Bed Occupancy" ,
@@ -3144,55 +3144,55 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <http://publications.europa.eu/resource/authority/data-theme/TECH> ;
 .
 
-<https://zenodo.org/record/25568212#author-1>
+<https://zenodo.org/record/25602797#author-1>
     a foaf:Organization ;
     foaf:name "Robert Koch-Institut" ;
 .
 
-<https://zenodo.org/record/25568212#dist-01-github>
+<https://zenodo.org/record/25602797#dist-01-github>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Intensivkapazitäten und Intensivbettenbelegung in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25568212" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Intensivkapazitäten und Intensivbettenbelegung in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25602797" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "GitHub ist eine soziales Netzwerk und Plattform, die es ermöglicht, Code-Repositories und Datensätze zu hosten, zu verwalten und zu teilen. Es bietet eine Vielzahl von Funktionen wie Versionskontrolle, Fehlerverfolgung, Zusammenarbeit und Teammanagement. GitHub ist eine der bekanntesten und am häufigsten verwendeten Plattformen für die gemeinsame Entwicklung von Software und Code, insbesondere für Open-Source-Projekte." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-23T14:30:15+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T14:30:15+01:00"^^xsd:dateTime ;
     dct:title "Github - Intensivkapazitäten und Intensivbettenbelegung in Deutschland" ;
     dcat:accessURL <https://github.com/robert-koch-institut/Intensivkapazitaeten_und_Intensivbettenbelegung_in_Deutschland> ;
 .
 
-<https://zenodo.org/record/25568212#dist-02-zenodo>
+<https://zenodo.org/record/25602797#dist-02-zenodo>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Intensivkapazitäten und Intensivbettenbelegung in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25568212" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Intensivkapazitäten und Intensivbettenbelegung in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25602797" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Zenodo ist eine europäische Plattform, die es Forschern, Wissenschaftlern und anderen Personen ermöglicht, Forschungsdaten, Publikationen, Präsentationen und andere wissenschaftliche Inhalte kostenlos zu teilen und zu veröffentlichen. Eine der Hauptstärken von Zenodo ist die Bereitstellung der Daten nach den FAIR Prinzipien, Daten sind langzeitarchiviert und wissenschaftlich zitierbar, um den Datenaustausch und die Zusammenarbeit zwischen Forschern zu erleichtern." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-23T14:30:15+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T14:30:15+01:00"^^xsd:dateTime ;
     dct:title "Zenodo - Intensivkapazitäten und Intensivbettenbelegung in Deutschland" ;
-    dcat:accessURL <https://zenodo.org/record/25568212> ;
+    dcat:accessURL <https://zenodo.org/record/25602797> ;
 .
 
-<https://zenodo.org/record/25568212#dist-03-zenodo-documentation>
+<https://zenodo.org/record/25602797#dist-03-zenodo-documentation>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Intensivkapazitäten und Intensivbettenbelegung in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25568212" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Intensivkapazitäten und Intensivbettenbelegung in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25602797" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Die Datensatzdokumentation enthält Informationen und Hinweise zum Entstehungskontext, dem Aufbau und der Nachnutzung der im Datensatz 'Intensivkapazitäten und Intensivbettenbelegung in Deutschland' bereitgestellten Daten" ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-23T14:30:15+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T14:30:15+01:00"^^xsd:dateTime ;
     dct:title "[Dokumentation]_Intensivkapazitaeten_und_Intensivbettenbelegung_in_Deutschland.pdf" ;
-    dcat:accessURL <https://zenodo.org/record/25568212/files/[Dokumentation]_Intensivkapazitaeten_und_Intensivbettenbelegung_in_Deutschland.pdf> ;
+    dcat:accessURL <https://zenodo.org/record/25602797/files/[Dokumentation]_Intensivkapazitaeten_und_Intensivbettenbelegung_in_Deutschland.pdf> ;
 .
 
-<https://zenodo.org/record/25565307>
+<https://zenodo.org/record/25600139>
     a dcat:Dataset ;
-    dcatde:contributor <https://zenodo.org/record/25565307#author-1> ;
+    dcatde:contributor <https://zenodo.org/record/25600139#author-1> ;
     dcatde:contributorID <http://dcat-ap.de/def/contributors/robertKochInstitut> ;
     dct:description "<p>Im Datensatz \"Krankenhaus-Bettenbelegung in Deutschland\" des Robert Koch-Instituts werden täglich aktualisierte Informationen zur Krankenhausbettenbelegung basierend auf den Meldungen nach dem Infektionsschutzgesetz (IfSG) bereitgestellt. Der Datensatz umfasst die Anzahl der betreibbaren, der belegten sowie der verfügbaren Betten auf Normalstationen für Erwachsene und Kinder deutschlandweit und auf Ebene der Bundesländer. Zusätzlich wird der Anteil der belegten sowie der verfügbaren Betten an den betreibbaren Betten bereitgestellt. Ziel ist es, frühzeitig eine Überlastung auf Normalstationen in deutschen Krankenhäusern auf Stadt-, Kreis- und Landesebene zu erkennen und gegensteuern zu können.</p>" ;
-    dct:issued "2026-12-23T13:01:04+01:00"^^xsd:dateTime ;
-    dct:modified "2026-12-23T13:01:04+01:00"^^xsd:dateTime ;
+    dct:issued "2026-12-24T19:19:56+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T19:19:56+01:00"^^xsd:dateTime ;
     dct:publisher
         [
             a foaf:Organization ;
@@ -3211,9 +3211,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             vcard:hasStreetAddress "Nordufer 20" ;
         ] ;
     dcat:distribution
-        <https://zenodo.org/record/25565307#dist-01-github> ,
-        <https://zenodo.org/record/25565307#dist-02-zenodo> ,
-        <https://zenodo.org/record/25565307#dist-03-zenodo-documentation> ;
+        <https://zenodo.org/record/25600139#dist-01-github> ,
+        <https://zenodo.org/record/25600139#dist-02-zenodo> ,
+        <https://zenodo.org/record/25600139#dist-03-zenodo-documentation> ;
     dcat:keyword
         "Deutschland" ,
         "Epidemiologie" ,
@@ -3233,46 +3233,46 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <http://publications.europa.eu/resource/authority/data-theme/TECH> ;
 .
 
-<https://zenodo.org/record/25565307#author-1>
+<https://zenodo.org/record/25600139#author-1>
     a foaf:Organization ;
     foaf:name "Robert Koch-Institut" ;
 .
 
-<https://zenodo.org/record/25565307#dist-01-github>
+<https://zenodo.org/record/25600139#dist-01-github>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Krankenhaus-Bettenbelegung in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25565307" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Krankenhaus-Bettenbelegung in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25600139" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "GitHub ist eine soziales Netzwerk und Plattform, die es ermöglicht, Code-Repositories und Datensätze zu hosten, zu verwalten und zu teilen. Es bietet eine Vielzahl von Funktionen wie Versionskontrolle, Fehlerverfolgung, Zusammenarbeit und Teammanagement. GitHub ist eine der bekanntesten und am häufigsten verwendeten Plattformen für die gemeinsame Entwicklung von Software und Code, insbesondere für Open-Source-Projekte." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-23T13:01:04+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T19:19:56+01:00"^^xsd:dateTime ;
     dct:title "Github - Krankenhaus-Bettenbelegung in Deutschland" ;
     dcat:accessURL <https://github.com/robert-koch-institut/Krankenhaus-Bettenbelegung_in_Deutschland> ;
 .
 
-<https://zenodo.org/record/25565307#dist-02-zenodo>
+<https://zenodo.org/record/25600139#dist-02-zenodo>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Krankenhaus-Bettenbelegung in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25565307" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Krankenhaus-Bettenbelegung in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25600139" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Zenodo ist eine europäische Plattform, die es Forschern, Wissenschaftlern und anderen Personen ermöglicht, Forschungsdaten, Publikationen, Präsentationen und andere wissenschaftliche Inhalte kostenlos zu teilen und zu veröffentlichen. Eine der Hauptstärken von Zenodo ist die Bereitstellung der Daten nach den FAIR Prinzipien, Daten sind langzeitarchiviert und wissenschaftlich zitierbar, um den Datenaustausch und die Zusammenarbeit zwischen Forschern zu erleichtern." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-23T13:01:04+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T19:19:56+01:00"^^xsd:dateTime ;
     dct:title "Zenodo - Krankenhaus-Bettenbelegung in Deutschland" ;
-    dcat:accessURL <https://zenodo.org/record/25565307> ;
+    dcat:accessURL <https://zenodo.org/record/25600139> ;
 .
 
-<https://zenodo.org/record/25565307#dist-03-zenodo-documentation>
+<https://zenodo.org/record/25600139#dist-03-zenodo-documentation>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Krankenhaus-Bettenbelegung in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25565307" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Krankenhaus-Bettenbelegung in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25600139" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Die Datensatzdokumentation enthält Informationen und Hinweise zum Entstehungskontext, dem Aufbau und der Nachnutzung der im Datensatz 'Krankenhaus-Bettenbelegung in Deutschland' bereitgestellten Daten" ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-23T13:01:04+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T19:19:56+01:00"^^xsd:dateTime ;
     dct:title "[Dokumentation]_Krankenhaus-Bettenbelegung_in_Deutschland.pdf" ;
-    dcat:accessURL <https://zenodo.org/record/25565307/files/[Dokumentation]_Krankenhaus-Bettenbelegung_in_Deutschland.pdf> ;
+    dcat:accessURL <https://zenodo.org/record/25600139/files/[Dokumentation]_Krankenhaus-Bettenbelegung_in_Deutschland.pdf> ;
 .
 
               <https://zenodo.org/record/7043025> a dcat:Dataset ;
@@ -3397,13 +3397,13 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
                     dct:modified "2023-06-14T09:43:28+02:00"^^xsd:dateTime;
                   ].
 
-<https://zenodo.org/record/25318270>
+<https://zenodo.org/record/25591812>
     a dcat:Dataset ;
-    dcatde:contributor <https://zenodo.org/record/25318270#author-1> ;
+    dcatde:contributor <https://zenodo.org/record/25591812#author-1> ;
     dcatde:contributorID <http://dcat-ap.de/def/contributors/robertKochInstitut> ;
     dct:description "<p>Im Datensatz \"Respiratorische Synzytialvirusfälle in Deutschland\" des Robert Koch-Instituts werden die Daten basierend auf Meldungen zu Infektionen mit dem Respiratorischen Synzytial-Virus (RSV) nach dem Infektionsschutzgesetz (IfSG) bereitgestellt. Darin enthalten sind Informationen auf Bundeslandebene zu Infektionen nach Falldefinition des Robert Koch-Instituts, differenziert nach Altersgruppen. Diese Daten dienen als Grundlage für epidemiologische Bewertungen und gesundheitspolitische Maßnahmen.</p>" ;
-    dct:issued "2026-12-17T08:00:13+01:00"^^xsd:dateTime ;
-    dct:modified "2026-12-17T08:00:13+01:00"^^xsd:dateTime ;
+    dct:issued "2026-12-24T08:02:05+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T08:02:05+01:00"^^xsd:dateTime ;
     dct:publisher
         [
             a foaf:Organization ;
@@ -3422,9 +3422,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             vcard:hasStreetAddress "Nordufer 20" ;
         ] ;
     dcat:distribution
-        <https://zenodo.org/record/25318270#dist-01-github> ,
-        <https://zenodo.org/record/25318270#dist-02-zenodo> ,
-        <https://zenodo.org/record/25318270#dist-03-zenodo-documentation> ;
+        <https://zenodo.org/record/25591812#dist-01-github> ,
+        <https://zenodo.org/record/25591812#dist-02-zenodo> ,
+        <https://zenodo.org/record/25591812#dist-03-zenodo-documentation> ;
     dcat:keyword
         "Deutschland" ,
         "Epidemiologie" ,
@@ -3448,61 +3448,61 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <http://publications.europa.eu/resource/authority/data-theme/TECH> ;
 .
 
-<https://zenodo.org/record/25318270#author-1>
+<https://zenodo.org/record/25591812#author-1>
     a foaf:Organization ;
     foaf:name "Robert Koch-Institut" ;
 .
 
-<https://zenodo.org/record/25318270#dist-01-github>
+<https://zenodo.org/record/25591812#dist-01-github>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Respiratorische Synzytialvirusfälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25318270" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Respiratorische Synzytialvirusfälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25591812" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "GitHub ist eine soziales Netzwerk und Plattform, die es ermöglicht, Code-Repositories und Datensätze zu hosten, zu verwalten und zu teilen. Es bietet eine Vielzahl von Funktionen wie Versionskontrolle, Fehlerverfolgung, Zusammenarbeit und Teammanagement. GitHub ist eine der bekanntesten und am häufigsten verwendeten Plattformen für die gemeinsame Entwicklung von Software und Code, insbesondere für Open-Source-Projekte." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T08:00:13+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T08:02:05+01:00"^^xsd:dateTime ;
     dct:title "Github - Respiratorische Synzytialvirusfälle in Deutschland" ;
     dcat:accessURL <https://github.com/robert-koch-institut/Respiratorische_Synzytialvirusfaelle_in_Deutschland> ;
 .
 
-<https://zenodo.org/record/25318270#dist-02-zenodo>
+<https://zenodo.org/record/25591812#dist-02-zenodo>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Respiratorische Synzytialvirusfälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25318270" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Respiratorische Synzytialvirusfälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25591812" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Zenodo ist eine europäische Plattform, die es Forschern, Wissenschaftlern und anderen Personen ermöglicht, Forschungsdaten, Publikationen, Präsentationen und andere wissenschaftliche Inhalte kostenlos zu teilen und zu veröffentlichen. Eine der Hauptstärken von Zenodo ist die Bereitstellung der Daten nach den FAIR Prinzipien, Daten sind langzeitarchiviert und wissenschaftlich zitierbar, um den Datenaustausch und die Zusammenarbeit zwischen Forschern zu erleichtern." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T08:00:13+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T08:02:05+01:00"^^xsd:dateTime ;
     dct:title "Zenodo - Respiratorische Synzytialvirusfälle in Deutschland" ;
-    dcat:accessURL <https://zenodo.org/record/25318270> ;
+    dcat:accessURL <https://zenodo.org/record/25591812> ;
 .
 
-<https://zenodo.org/record/25318270#dist-03-zenodo-documentation>
+<https://zenodo.org/record/25591812#dist-03-zenodo-documentation>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Respiratorische Synzytialvirusfälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25318270" ;
+    dcatde:licenseAttributionByText "Robert Koch-Institut. (2026). Respiratorische Synzytialvirusfälle in Deutschland [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25591812" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Die Datensatzdokumentation enthält Informationen und Hinweise zum Entstehungskontext, dem Aufbau und der Nachnutzung der im Datensatz 'Respiratorische Synzytialvirusfälle in Deutschland' bereitgestellten Daten" ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T08:00:13+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T08:02:05+01:00"^^xsd:dateTime ;
     dct:title "[Dokumentation]_Respiratorische_Synzytialvirusfaelle_in_Deutschland.pdf" ;
-    dcat:accessURL <https://zenodo.org/record/25318270/files/[Dokumentation]_Respiratorische_Synzytialvirusfaelle_in_Deutschland.pdf> ;
+    dcat:accessURL <https://zenodo.org/record/25591812/files/[Dokumentation]_Respiratorische_Synzytialvirusfaelle_in_Deutschland.pdf> ;
 .
 
-<https://zenodo.org/record/25320608>
+<https://zenodo.org/record/25593599>
     a dcat:Dataset ;
     dcatde:contributor
-        <https://zenodo.org/record/25320608#author-1> ,
-        <https://zenodo.org/record/25320608#author-2> ,
-        <https://zenodo.org/record/25320608#author-3> ,
-        <https://zenodo.org/record/25320608#author-4> ,
-        <https://zenodo.org/record/25320608#author-5> ,
-        <https://zenodo.org/record/25320608#author-6> ;
+        <https://zenodo.org/record/25593599#author-1> ,
+        <https://zenodo.org/record/25593599#author-2> ,
+        <https://zenodo.org/record/25593599#author-3> ,
+        <https://zenodo.org/record/25593599#author-4> ,
+        <https://zenodo.org/record/25593599#author-5> ,
+        <https://zenodo.org/record/25593599#author-6> ;
     dcatde:contributorID <http://dcat-ap.de/def/contributors/robertKochInstitut> ;
     dct:description "<p>Im Datensatz \"SARI-Hospitalisierungsinzidenz\" des Robert Koch-Instituts werden die wöchentlichen Inzidenzen schwerer akuter respiratorischer Infektionen (SARI) auf Bundesebene in Deutschland bereitgestellt. Die Daten stammen aus der syndromischen Krankenhaussurveillance ICOSARI, die auf ICD-10-Diagnosecodes aus etwa 70 Sentinelkliniken basiert. Der Datensatz umfasst Hospitalisierungsinzidenzen pro 100.000 Einwohner, aufgeschlüsselt nach Altersgruppen, Saison und Kalenderwoche. Neben der Gesamtheit aller SARI-Fälle werden auch Fälle mit zusätzlicher COVID-19-, Influenza- oder RSV-Diagnose separat erfasst. Die Surveillance liefert entscheidende Informationen zur Krankheitslast akuter respiratorischer Erkrankungen und dient als Grundlage für epidemiologische Bewertungen und Empfehlungen für gesundheitspolitische Maßnahmen.</p>" ;
-    dct:issued "2026-12-17T09:55:15+01:00"^^xsd:dateTime ;
-    dct:modified "2026-12-17T09:55:15+01:00"^^xsd:dateTime ;
+    dct:issued "2026-12-24T09:08:30+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:08:30+01:00"^^xsd:dateTime ;
     dct:publisher
         [
             a foaf:Organization ;
@@ -3521,9 +3521,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             vcard:hasStreetAddress "Nordufer 20" ;
         ] ;
     dcat:distribution
-        <https://zenodo.org/record/25320608#dist-01-github> ,
-        <https://zenodo.org/record/25320608#dist-02-zenodo> ,
-        <https://zenodo.org/record/25320608#dist-03-zenodo-documentation> ;
+        <https://zenodo.org/record/25593599#dist-01-github> ,
+        <https://zenodo.org/record/25593599#dist-02-zenodo> ,
+        <https://zenodo.org/record/25593599#dist-03-zenodo-documentation> ;
     dcat:keyword
         "Atemwegsinfektionen" ,
         "Deutschland" ,
@@ -3562,76 +3562,76 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <http://publications.europa.eu/resource/authority/data-theme/TECH> ;
 .
 
-<https://zenodo.org/record/25320608#author-1>
+<https://zenodo.org/record/25593599#author-1>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0002-8712-6399> ;
     foaf:name "Kristin Tolksdorf" ;
 .
 
-<https://zenodo.org/record/25320608#author-2>
+<https://zenodo.org/record/25593599#author-2>
     a foaf:Person ;
     foaf:account <https://orcid.org/0009-0004-3024-6797> ;
     foaf:name "Luise Goerlitz" ;
 .
 
-<https://zenodo.org/record/25320608#author-3>
+<https://zenodo.org/record/25593599#author-3>
     a foaf:Person ;
     foaf:name "Doreen Staat" ;
 .
 
-<https://zenodo.org/record/25320608#author-4>
+<https://zenodo.org/record/25593599#author-4>
     a foaf:Person ;
     foaf:account <https://orcid.org/0009-0007-4442-9633> ;
     foaf:name "Tamar Gvaladze" ;
 .
 
-<https://zenodo.org/record/25320608#author-5>
+<https://zenodo.org/record/25593599#author-5>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0003-3413-1431> ;
     foaf:name "Walter Haas" ;
 .
 
-<https://zenodo.org/record/25320608#author-6>
+<https://zenodo.org/record/25593599#author-6>
     a foaf:Person ;
     foaf:account <https://orcid.org/0000-0003-3448-3357> ;
     foaf:name "Silke Buda" ;
 .
 
-<https://zenodo.org/record/25320608#dist-01-github>
+<https://zenodo.org/record/25593599#dist-01-github>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Tolksdorf, K., Goerlitz, L., Staat, D., Gvaladze, T., Haas, W., & Buda, S. (2026). SARI-Hospitalisierungsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25320608" ;
+    dcatde:licenseAttributionByText "Tolksdorf, K., Goerlitz, L., Staat, D., Gvaladze, T., Haas, W., & Buda, S. (2026). SARI-Hospitalisierungsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25593599" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "GitHub ist eine soziales Netzwerk und Plattform, die es ermöglicht, Code-Repositories und Datensätze zu hosten, zu verwalten und zu teilen. Es bietet eine Vielzahl von Funktionen wie Versionskontrolle, Fehlerverfolgung, Zusammenarbeit und Teammanagement. GitHub ist eine der bekanntesten und am häufigsten verwendeten Plattformen für die gemeinsame Entwicklung von Software und Code, insbesondere für Open-Source-Projekte." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T09:55:15+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:08:30+01:00"^^xsd:dateTime ;
     dct:title "Github - SARI-Hospitalisierungsinzidenz" ;
     dcat:accessURL <https://github.com/robert-koch-institut/SARI-Hospitalisierungsinzidenz> ;
 .
 
-<https://zenodo.org/record/25320608#dist-02-zenodo>
+<https://zenodo.org/record/25593599#dist-02-zenodo>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Tolksdorf, K., Goerlitz, L., Staat, D., Gvaladze, T., Haas, W., & Buda, S. (2026). SARI-Hospitalisierungsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25320608" ;
+    dcatde:licenseAttributionByText "Tolksdorf, K., Goerlitz, L., Staat, D., Gvaladze, T., Haas, W., & Buda, S. (2026). SARI-Hospitalisierungsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25593599" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Zenodo ist eine europäische Plattform, die es Forschern, Wissenschaftlern und anderen Personen ermöglicht, Forschungsdaten, Publikationen, Präsentationen und andere wissenschaftliche Inhalte kostenlos zu teilen und zu veröffentlichen. Eine der Hauptstärken von Zenodo ist die Bereitstellung der Daten nach den FAIR Prinzipien, Daten sind langzeitarchiviert und wissenschaftlich zitierbar, um den Datenaustausch und die Zusammenarbeit zwischen Forschern zu erleichtern." ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T09:55:15+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:08:30+01:00"^^xsd:dateTime ;
     dct:title "Zenodo - SARI-Hospitalisierungsinzidenz" ;
-    dcat:accessURL <https://zenodo.org/record/25320608> ;
+    dcat:accessURL <https://zenodo.org/record/25593599> ;
 .
 
-<https://zenodo.org/record/25320608#dist-03-zenodo-documentation>
+<https://zenodo.org/record/25593599#dist-03-zenodo-documentation>
     a dcat:Distribution ;
-    dcatde:licenseAttributionByText "Tolksdorf, K., Goerlitz, L., Staat, D., Gvaladze, T., Haas, W., & Buda, S. (2026). SARI-Hospitalisierungsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25320608" ;
+    dcatde:licenseAttributionByText "Tolksdorf, K., Goerlitz, L., Staat, D., Gvaladze, T., Haas, W., & Buda, S. (2026). SARI-Hospitalisierungsinzidenz [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25593599" ;
     dcatde:plannedAvailability <http://dcat-ap.de/def/plannedAvailability/stable> ;
     dct:description "Die Datensatzdokumentation enthält Informationen und Hinweise zum Entstehungskontext, dem Aufbau und der Nachnutzung der im Datensatz 'SARI-Hospitalisierungsinzidenz' bereitgestellten Daten" ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/PDF> ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <http://dcat-ap.de/def/licenses/cc-by/4.0> ;
-    dct:modified "2026-12-17T09:55:15+01:00"^^xsd:dateTime ;
+    dct:modified "2026-12-24T09:08:30+01:00"^^xsd:dateTime ;
     dct:title "[Dokumentation]_SARI-Hospitalisierungsinzidenz.pdf" ;
-    dcat:accessURL <https://zenodo.org/record/25320608/files/[Dokumentation]_SARI-Hospitalisierungsinzidenz.pdf> ;
+    dcat:accessURL <https://zenodo.org/record/25593599/files/[Dokumentation]_SARI-Hospitalisierungsinzidenz.pdf> ;
 .
 
 <https://zenodo.org/record/25376441>
